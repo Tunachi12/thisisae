@@ -1,0 +1,150 @@
+/* Barra principal fija arriba */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px;
+  border-bottom: 2px solid #ccc;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+/* Alineación de los lados */
+.navbar-left, .navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Tres líneas del menú hamburguesa */
+.hamburger {
+  cursor: pointer;
+}
+.line {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: black;
+  margin: 4px 0;
+}
+
+/* Imagen del logo redondo */
+.logo-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+
+/* Buscador del centro */
+.navbar-center {
+  flex: 1;
+  max-width: 400px;
+}
+.search-bar {
+  width: 100%;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+/* Contenedor para posicionar las ventanitas */
+.icon-box {
+  position: relative;
+}
+.nav-icon-carrito {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.nav-icon-login {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+/* Número chiquito arriba del carrito */
+.numero-carrito {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: black;
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.logo-lubcker {
+  height: 60px;
+  right: 60px;
+  cursor: pointer;
+  display: flex;
+}
+
+/* Las ventanitas que aparecen al hacer clic */
+.ventanita-flotante {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: white;
+  border: 2px solid black;
+  padding: 15px;
+  width: 18px0;
+  min-width: 180px;
+  box-sizing: border-box;
+}
+.ventanita-flotante button {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  padding: 5px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.ventanita-flotante h4, .ventanita-flotante p {
+  margin: 5px 0;
+}
+
+/* Menú lateral gris que sale al tocar la hamburguesa */
+.menu-lateral {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: white;
+  border-right: 2px solid black;
+  padding: 20px;
+  z-index: 200;
+  box-sizing: border-box;
+}
+.btn-cerrar {
+  float: right;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+.menu-lateral ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 40px;
+}
+.menu-lateral li {
+  padding: 10px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #ccc;
+  cursor: pointer;
+}
